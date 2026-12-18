@@ -1,5 +1,7 @@
 # BACAM
 
+**UPDATE (2027.12.17):** 🎉🎉🎉 Our paper has been accepted at ICLR 2027!
+
 Official implementation of **BACAM: Behavior-Aware Continual Agent Merging for Multi-Turn Interaction**.
 
 Model merging offers a way to integrate the capabilities of specialized experts,
